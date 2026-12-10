@@ -45,22 +45,21 @@ For an isolated CLI environment, use `pipx install cink==0.2.2` or
 
 The wheel contains no native extensions and is platform independent. Release
 evidence records the Python version and operating system actually exercised.
-Verified wheels and source distributions are also attached to the
-[GitHub release](https://github.com/corbet-foss/cink/releases/tag/v0.2.2).
 
 ## JSR
 
-The 0.2.2 release targets
-[`@corbet-labs/cink`](https://jsr.io/@corbet-labs/cink@0.2.2):
+The JSR package is [`@corbet-labs/cink`](https://jsr.io/@corbet-labs/cink). The automated
+release route does not upload to JSR yet, so JSR can trail the other registries; use
+the version on its package page:
 
 ```sh
-deno add jsr:@corbet-labs/cink@0.2.2
+deno add jsr:@corbet-labs/cink
 ```
 
 ## Typst
 
-Download `cink-0.2.2-typst.tar.gz` from the matching GitHub release and
-extract its contents into `typst/packages/local/cink/0.2.2` under your
+Check out the release tag `v0.2.2` of the source repository and copy `typst.toml`, `README.md`, `LICENSE`, `LICENSES`, `typst` and `tables`
+into `typst/packages/local/cink/0.2.2` under your
 [Typst data directory](https://github.com/typst/packages#local-packages):
 
 | System | Data directory |
@@ -73,8 +72,9 @@ extract its contents into `typst/packages/local/cink/0.2.2` under your
 #import "@local/cink:0.2.2": *
 ```
 
-The archive includes its manifest, tables, source, and licenses. CI compiles
-an example against a fresh installation of the actual archive with Typst 0.15.
+Those files are the package: its manifest, tables, source, and licenses. CI packs them with
+`scripts/package-typst.py` and compiles an example against a fresh installation of that archive with Typst 0.15;
+the archive is not a release file.
 For the Typst web app, upload the extracted files and import the entrypoint
 listed in `typst.toml` by its relative path.
 

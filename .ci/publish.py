@@ -10,7 +10,7 @@ import sys
 import tarfile
 import tempfile
 
-REPOSITORY = "corbet-foss/cink"
+REPOSITORY = "corbet-libre/cink"
 LIMIT = 128 * 1024 * 1024
 
 

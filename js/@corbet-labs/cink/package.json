@@ -9,7 +9,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/corbet-foss/cink.git",
+    "url": "git+https://git.corbet.ch/corbet-libre/cink.git",
     "directory": "js/@corbet-labs/cink"
   },
   "type": "module",
@@ -56,9 +56,9 @@
   "engines": {
     "node": ">=20"
   },
-  "homepage": "https://github.com/corbet-foss/cink#readme",
+  "homepage": "https://git.corbet.ch/corbet-libre/cink",
   "bugs": {
-    "url": "https://github.com/corbet-foss/cink/issues"
+    "url": "https://git.corbet.ch/corbet-libre/cink/issues"
   },
   "keywords": [
     "i18n",
